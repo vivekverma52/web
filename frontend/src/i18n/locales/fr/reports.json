@@ -1,0 +1,96 @@
+{
+  "filters": {
+    "title": "Filtres",
+    "startDate": "Date de début",
+    "endDate": "Date de fin",
+    "turretName": "Nom de la tourelle",
+    "lineName": "Nom de la ligne",
+    "partyNumber": "Numéro de partie",
+    "state": "État",
+    "username": "Nom d'utilisateur",
+    "applyFilters": "Appliquer les filtres",
+    "clearFilters": "Effacer les filtres",
+    "selectDate": "Sélectionner une date",
+    "allTurrets": "Toutes les tourelles",
+    "allStates": "Tous les états",
+    "deviceIdentifier": "Identifiant Appareil",
+    "callId": "ID Appel",
+    "reason": "Raison",
+    "lineNo": "N° Ligne",
+    "to": "À",
+    "searchTurret": "Rechercher tourelle..."
+  },
+  "columns": {
+    "dateTime": "Date et Heure",
+    "turretName": "Nom Tourelle",
+    "lineName": "Nom Ligne",
+    "partyNumber": "N° Partie",
+    "duration": "Durée",
+    "state": "État",
+    "type": "Type",
+    "username": "Utilisateur",
+    "loginTime": "Heure de connexion",
+    "logoutTime": "Heure de déconnexion",
+    "ipAddress": "Adresse IP",
+    "disconnectTime": "Heure de déconnexion",
+    "reconnectTime": "Heure de reconnexion",
+    "sessionDuration": "Durée de session",
+    "deviceId": "Identifiant Appareil",
+    "callId": "ID Appel",
+    "createdOn": "Créé le",
+    "reason": "Raison",
+    "timestamp": "Horodatage",
+    "lineNo": "N° Ligne",
+    "loginState": "État Connexion",
+    "logoutState": "État Déconnexion",
+    "status": "Statut"
+  },
+  "charts": {
+    "states": "États",
+    "byHour": "Par Heure",
+    "reasons": "Raisons",
+    "timeline": "Chronologie",
+    "byTurret": "Par Tourelle"
+  },
+  "pages": {
+    "callAudit": {
+      "title": "Audit des Appels",
+      "description": "Historique détaillé des appels tourelle avec filtres avancés."
+    },
+    "loginLogoutAudit": {
+      "title": "Audit Connexion/Déconnexion",
+      "description": "Journal des sessions de connexion et déconnexion."
+    },
+    "ipPhoneAudit": {
+      "title": "Audit Téléphones IP",
+      "description": "Historique d'activité des téléphones IP."
+    },
+    "ipPhoneDisconnect": {
+      "title": "Déconnexions Téléphones IP",
+      "description": "Journal des événements de déconnexion des téléphones IP."
+    },
+    "turretDisconnect": {
+      "title": "Déconnexions Tourelle",
+      "description": "Journal des événements de déconnexion des tourelles."
+    }
+  },
+  "export": {
+    "button": "Exporter en Excel",
+    "success": "Export réussi.",
+    "error": "Échec de l'export.",
+    "filename": "rapport_{{date}}"
+  },
+  "callStates": {
+    "conv": "Conv", "conn": "Conn", "disc": "Déco", "idle": "Libre"
+  },
+  "recording": {
+    "title": "Enregistrements", "available": "Disponible", "notAvailable": "N/D"
+  },
+  "stats": {
+    "turrets": "Tourelles", "lines": "Lignes"
+  },
+  "noData": "Aucune donnée disponible pour les filtres sélectionnés.",
+  "noSessionData": "Aucune donnée de session disponible",
+  "noMatchFilters": "Aucun enregistrement ne correspond à vos filtres",
+  "loading": "Chargement des données du rapport..."
+}

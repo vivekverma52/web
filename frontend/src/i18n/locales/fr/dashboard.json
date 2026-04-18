@@ -1,0 +1,137 @@
+{
+  "title": "Tableau de Bord",
+  "stats": {
+    "totalToday": "Total Aujourd'hui",
+    "incoming": "Entrant",
+    "outgoing": "Sortant",
+    "missed": "Manqué",
+    "channels": "Canaux",
+    "active": "Actifs",
+    "inactive": "Inactifs",
+    "total": "Total"
+  },
+  "realtime": {
+    "turretConnected": "Tourelle Connectée",
+    "turretConnectedDesc": "{{name}} est maintenant en ligne.",
+    "callEnded": "Appel Terminé",
+    "callEndedDesc": "L'appel avec {{party}} est terminé",
+    "newCrmData": "Nouvelles Données CRM Reçues",
+    "connecting": "Connexion en cours...",
+    "reconnecting": "Reconnexion...",
+    "liveUpdates": "Mises à jour en temps réel",
+    "connected": "Connecté",
+    "disconnected": "Déconnecté",
+    "liveUpdateReceived": "Mise à jour en direct reçue !",
+    "dataUpdated": "Données mises à jour !"
+  },
+  "sections": {
+    "turretStatus": "Statut des Tourelles",
+    "callActivity": "Activité des Appels",
+    "channelOverview": "Vue d'ensemble des Canaux",
+    "recentActivity": "Activité Récente",
+    "statusDistribution": "Répartition des Statuts",
+    "stateDistribution": "Répartition des États",
+    "activityTimeline": "Chronologie d'Activité"
+  },
+  "channel": {
+    "label": "Canal",
+    "number": "Canal {{number}}",
+    "idle": "Inactif",
+    "busy": "Occupé",
+    "ringing": "Sonnerie"
+  },
+  "charts": {
+    "callStats": "Stats Appels",
+    "callStatistics": "Statistiques des Appels",
+    "topDealers": "Meilleurs Concessionnaires",
+    "todaySummary": "Résumé du Jour"
+  },
+  "chartOptions": {
+    "bar": "Graphique en barres",
+    "pie": "Graphique circulaire",
+    "line": "Graphique linéaire",
+    "area": "Graphique de zone",
+    "donut": "Graphique en anneau",
+    "radial": "Graphique radial"
+  },
+  "callStates": {
+    "active": "Actif",
+    "ringing": "Sonnerie",
+    "hold": "En attente",
+    "idle": "Inactif",
+    "conversation": "En conversation",
+    "commonHold": "Attente commune",
+    "incoming": "Entrant",
+    "outgoing": "Sortant"
+  },
+  "turret": {
+    "loadingTurrets": "Chargement des tourelles actives...",
+    "noActiveTurrets": "Aucune tourelle active trouvée",
+    "waitingOnline": "En attente que des tourelles se connectent...",
+    "lines": "Lignes",
+    "noLineData": "Pas encore de données de ligne",
+    "inConversation": "en conversation",
+    "profile": "Profil",
+    "channels": "Canal",
+    "channelsPlural": "Canaux",
+    "partyNo": "N° de partie",
+    "direction": "Direction",
+    "line": "Ligne"
+  },
+  "tableHeaders": {
+    "turretName": "Nom de la Tourelle",
+    "profile": "Profil",
+    "ipAddress": "Adresse IP",
+    "port": "Port",
+    "channels": "Canaux",
+    "activeLines": "Lignes Actives",
+    "status": "Statut"
+  },
+  "badges": {
+    "conv": "Conv",
+    "ring": "Sonn",
+    "hold": "Att",
+    "active": "● Actif",
+    "inactive": "○ Inactif"
+  },
+  "alerts": {
+    "recordingServiceTitle": "SERVICE D'ENREGISTREMENT NON ACTIF",
+    "turretDisconnectedTitle": "TOURELLE DÉCONNECTÉE",
+    "turretDisconnectedDesc": "Une tourelle a été déconnectée.",
+    "disconnectWarningDesc": "Un avertissement de déconnexion a été reçu.",
+    "dismiss": "Ignorer",
+    "turretName": "Nom de la Tourelle",
+    "reason": "Raison",
+    "ipAddress": "Adresse IP",
+    "profile": "Profil",
+    "officeLocation": "Emplacement du Bureau",
+    "timestamp": "Horodatage",
+    "message": "Message",
+    "noDetails": "Aucun détail disponible."
+  },
+  "crm": {
+    "title": "Tableau de Bord des Transactions",
+    "subtitle": "Données de transactions en temps réel avec intégration d'appels",
+    "incomingCallTitle": "APPEL ENTRANT AVEC DONNÉES",
+    "party": "Partie",
+    "recentDeals": "Transactions récentes :",
+    "noDealsData": "Aucune donnée de transaction pour cet appel",
+    "noCrmMessages": "Aucun message CRM pour l'instant",
+    "waitingCrmData": "En attente des données CRM...",
+    "checkConnection": "Veuillez vérifier votre connexion WebSocket",
+    "todayCalls": "APPELS DU JOUR",
+    "messages": "Messages",
+    "recentParties": "Parties Récentes",
+    "action": "Action",
+    "partyNumber": "Numéro de Partie",
+    "dealsCount": "Nombre de Transactions",
+    "timestamp": "Horodatage",
+    "message": "Message"
+  },
+  "channelCard": {
+    "ipAddress": "Adresse IP",
+    "lineNo": "N° de ligne",
+    "partyNo": "N° de partie",
+    "unknownTurret": "Tourelle Inconnue"
+  }
+}

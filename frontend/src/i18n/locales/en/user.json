@@ -1,0 +1,72 @@
+{
+  "entity": { "singular": "User", "plural": "Users" },
+  "fields": {
+    "id": "ID", "name": "Name", "fullName": "Full Name", "username": "Username", "password": "Password",
+    "phoneNumber": "Phone Number", "gender": "Gender", "genderMale": "Male",
+    "genderFemale": "Female", "genderOther": "Other", "locationId": "Location ID",
+    "roles": "Roles", "assignRoles": "Assign Roles", "status": "Status",
+    "createdAt": "Created At", "lastLogin": "Last Login"
+  },
+  "actions": {
+    "create": "Add User", "edit": "Edit User", "delete": "Delete User", "assignRoles": "Assign Roles"
+  },
+  "messages": {
+    "createSuccess": "User created successfully.", "createError": "Failed to create user.",
+    "updateSuccess": "User updated successfully.", "updateError": "Failed to update user.",
+    "deleteSuccess": "User deleted successfully.", "deleteError": "Failed to delete user."
+  },
+  "table": { "noUsers": "No users found.", "searchPlaceholder": "Search users..." },
+  "tabs": { "users": "Users", "roles": "Roles", "permissions": "Permissions" },
+  "page": { "title": "User Management", "subtitle": "Manage users, roles, and access permissions" },
+  "modals": {
+    "createTitle": "Create New User",
+    "editTitle": "Edit User",
+    "editTitleWithName": "Edit User: {{username}}",
+    "deleteTitle": "Delete User",
+    "deleteConfirm": "Are you sure you want to delete this user? This action cannot be undone.",
+    "noRolesAvailable": "No roles available. Create roles first.",
+    "noUserSelected": "Error: No user selected for editing",
+    "fullNameLabel": "Full Name *",
+    "fullNameOptionalLabel": "Full Name",
+    "fullNamePlaceholder": "Enter full name",
+    "usernameLabelRequired": "Username *",
+    "usernamePlaceholder": "Enter username",
+    "passwordLabel": "Password *",
+    "passwordPlaceholder": "Enter password",
+    "phoneLabel": "Phone Number *",
+    "phoneOptionalLabel": "Phone Number",
+    "phonePlaceholder": "e.g. 9876546210",
+    "genderLabel": "Gender *",
+    "genderOptionalLabel": "Gender",
+    "genderPlaceholder": "Select gender",
+    "locationIdLabel": "Location ID *",
+    "locationIdOptionalLabel": "Location ID",
+    "locationIdPlaceholder": "e.g. 1",
+    "assignRolesLabel": "Assign Roles *",
+    "assignRolesOptionalLabel": "Assign Roles",
+    "creating": "Creating...",
+    "createUser": "Create User",
+    "saving": "Saving...",
+    "saveChanges": "Save Changes"
+  },
+  "profile": {
+    "personalInfo": "Personal Information",
+    "personalInfoDesc": "Account details and contact info",
+    "noRolesAssigned": "No roles assigned",
+    "noTurretAssigned": "No turret assigned",
+    "contactAdmin": "Contact admin to get a turret assigned.",
+    "memberSince": "Member Since",
+    "assignedTurret": "Assigned Turret",
+    "turretDetails": "Turret Details",
+    "turretDetailsDesc": "Hardware and network configuration",
+    "loadingTurret": "Loading turret info...",
+    "turretUnavailable": "Turret details unavailable",
+    "failedToLoad": "Failed to load profile.",
+    "notificationIp": "Notification IP",
+    "channels": "Channels",
+    "coordinates": "Coordinates",
+    "officeLocation": "Office Location",
+    "turretId": "Turret ID",
+    "ipAddress": "IP Address"
+  }
+}

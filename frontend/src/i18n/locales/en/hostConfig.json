@@ -1,0 +1,44 @@
+{
+  "entity": { "singular": "Host Config", "plural": "Host Configs" },
+  "page": {
+    "title": "Host IP Configuration",
+    "subtitle": "Manage host names and IP address mappings",
+    "totalHosts": "Total Hosts",
+    "addHost": "Add Host"
+  },
+  "fields": {
+    "id": "ID", "name": "Config Name", "hostName": "Host Name", "ipAddress": "Host IP Address",
+    "port": "Port", "protocol": "Protocol", "description": "Description",
+    "status": "Status", "createdAt": "Created At"
+  },
+  "placeholders": {
+    "hostName": "Enter Host Name",
+    "ipAddress": "e.g. 192.168.100.93"
+  },
+  "actions": {
+    "create": "Add Config", "edit": "Edit Config", "delete": "Delete Config"
+  },
+  "messages": {
+    "createSuccess": "Host config created successfully.", "createError": "Failed to create host config.",
+    "updateSuccess": "Host config updated successfully.", "updateError": "Failed to update host config.",
+    "deleteSuccess": "Host config deleted successfully.", "deleteError": "Failed to delete host config.",
+    "hostFound": "Host found", "hostNotFound": "Not found",
+    "hostFoundDesc": "Host: {{name}} | IP: {{ip}}",
+    "hostNotFoundDesc": "No host configuration found for IP: {{ip}}",
+    "deleteConfirmHost": "Are you sure you want to delete host \"{{name}}\" ({{ip}})? This action cannot be undone."
+  },
+  "table": {
+    "noConfigs": "No configurations found.",
+    "searchPlaceholder": "Search configurations...",
+    "noHostsFound": "No host configurations found. Create one to get started.",
+    "searchByIp": "Search by IP address...",
+    "loading": "Loading host configurations...",
+    "hostName": "Host Name",
+    "ipAddress": "IP Address"
+  },
+  "modals": {
+    "createTitle": "Add Host Config", "editTitle": "Edit Host Config",
+    "deleteTitle": "Delete Host Config",
+    "deleteConfirm": "Are you sure you want to delete this configuration? This action cannot be undone."
+  }
+}

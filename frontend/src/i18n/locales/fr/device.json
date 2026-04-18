@@ -1,0 +1,46 @@
+{
+  "entity": {
+    "singular": "Téléphone IP",
+    "plural": "Téléphones IP"
+  },
+  "page": {
+    "title": "Gestion des Appareils",
+    "addDevice": "Ajouter un Appareil",
+    "chartStatus": "Statut",
+    "chartTypes": "Types"
+  },
+  "fields": {
+    "id": "Identifiant",
+    "name": "Nom du Périphérique",
+    "ipAddress": "Adresse IP",
+    "port": "Port",
+    "macAddress": "Adresse MAC",
+    "model": "Modèle",
+    "status": "Statut",
+    "location": "Emplacement",
+    "turretId": "Tourelle Associée"
+  },
+  "actions": {
+    "create": "Ajouter un Téléphone IP",
+    "edit": "Modifier le Téléphone IP",
+    "delete": "Supprimer le Téléphone IP"
+  },
+  "messages": {
+    "createSuccess": "Téléphone IP créé avec succès.",
+    "createError": "Échec de la création du téléphone IP.",
+    "updateSuccess": "Téléphone IP mis à jour avec succès.",
+    "updateError": "Échec de la mise à jour du téléphone IP.",
+    "deleteSuccess": "Téléphone IP supprimé avec succès.",
+    "deleteError": "Échec de la suppression du téléphone IP."
+  },
+  "table": {
+    "noDevices": "Aucun téléphone IP trouvé.",
+    "searchPlaceholder": "Rechercher un téléphone IP..."
+  },
+  "modals": {
+    "createTitle": "Ajouter un Téléphone IP",
+    "editTitle": "Modifier le Téléphone IP",
+    "deleteTitle": "Supprimer le Téléphone IP",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer ce téléphone IP ? Cette action est irréversible."
+  }
+}

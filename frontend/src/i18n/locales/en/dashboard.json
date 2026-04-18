@@ -1,0 +1,137 @@
+{
+  "title": "Dashboard",
+  "stats": {
+    "totalToday": "Total Today",
+    "incoming": "Incoming",
+    "outgoing": "Outgoing",
+    "missed": "Missed",
+    "channels": "Channels",
+    "active": "Active",
+    "inactive": "Inactive",
+    "total": "Total"
+  },
+  "realtime": {
+    "turretConnected": "Turret Connected",
+    "turretConnectedDesc": "{{name}} is now online.",
+    "callEnded": "Call Ended",
+    "callEndedDesc": "Call with {{party}} has ended",
+    "newCrmData": "New CRM Data Received",
+    "connecting": "Connecting...",
+    "reconnecting": "Reconnecting...",
+    "liveUpdates": "Live Updates",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "liveUpdateReceived": "Live update received!",
+    "dataUpdated": "Data Updated!"
+  },
+  "sections": {
+    "turretStatus": "Turret Status",
+    "callActivity": "Call Activity",
+    "channelOverview": "Channel Overview",
+    "recentActivity": "Recent Activity",
+    "statusDistribution": "Status Distribution",
+    "stateDistribution": "State Distribution",
+    "activityTimeline": "Activity Timeline"
+  },
+  "channel": {
+    "label": "Channel",
+    "number": "Channel {{number}}",
+    "idle": "Idle",
+    "busy": "Busy",
+    "ringing": "Ringing"
+  },
+  "charts": {
+    "callStats": "Call Stats",
+    "callStatistics": "Call Statistics",
+    "topDealers": "Top Dealers",
+    "todaySummary": "Today Summary"
+  },
+  "chartOptions": {
+    "bar": "Bar Chart",
+    "pie": "Pie Chart",
+    "line": "Line Chart",
+    "area": "Area Chart",
+    "donut": "Donut Chart",
+    "radial": "Radial Chart"
+  },
+  "callStates": {
+    "active": "Active",
+    "ringing": "Ringing",
+    "hold": "Hold",
+    "idle": "Idle",
+    "conversation": "Conversation",
+    "commonHold": "CommonHold",
+    "incoming": "Incoming",
+    "outgoing": "Outgoing"
+  },
+  "turret": {
+    "loadingTurrets": "Loading active turrets...",
+    "noActiveTurrets": "No active turrets found",
+    "waitingOnline": "Waiting for turrets to come online...",
+    "lines": "Lines",
+    "noLineData": "No line data yet",
+    "inConversation": "in conversation",
+    "profile": "Profile",
+    "channels": "Channel",
+    "channelsPlural": "Channels",
+    "partyNo": "Party No",
+    "direction": "Direction",
+    "line": "Line"
+  },
+  "tableHeaders": {
+    "turretName": "Turret Name",
+    "profile": "Profile",
+    "ipAddress": "IP Address",
+    "port": "Port",
+    "channels": "Channels",
+    "activeLines": "Active Lines",
+    "status": "Status"
+  },
+  "badges": {
+    "conv": "Conv",
+    "ring": "Ring",
+    "hold": "Hold",
+    "active": "● Active",
+    "inactive": "○ Inactive"
+  },
+  "alerts": {
+    "recordingServiceTitle": "RECORDING SERVICE NOT RUNNING",
+    "turretDisconnectedTitle": "TURRET DISCONNECTED",
+    "turretDisconnectedDesc": "A turret has been disconnected.",
+    "disconnectWarningDesc": "A disconnect warning has been received.",
+    "dismiss": "Dismiss",
+    "turretName": "Turret Name",
+    "reason": "Reason",
+    "ipAddress": "IP Address",
+    "profile": "Profile",
+    "officeLocation": "Office Location",
+    "timestamp": "Timestamp",
+    "message": "Message",
+    "noDetails": "No details available."
+  },
+  "crm": {
+    "title": "Deals Dashboard",
+    "subtitle": "Real-time deals data with call integration",
+    "incomingCallTitle": "INCOMING CALL WITH DATA",
+    "party": "Party",
+    "recentDeals": "Recent Deals:",
+    "noDealsData": "No deals data available for this call",
+    "noCrmMessages": "No CRM messages yet",
+    "waitingCrmData": "Waiting for CRM data...",
+    "checkConnection": "Please check your WebSocket connection",
+    "todayCalls": "TODAY CALLS",
+    "messages": "Messages",
+    "recentParties": "Recent Parties",
+    "action": "Action",
+    "partyNumber": "Party Number",
+    "dealsCount": "Deals Count",
+    "timestamp": "Timestamp",
+    "message": "Message"
+  },
+  "channelCard": {
+    "ipAddress": "IP Address",
+    "lineNo": "Line No",
+    "partyNo": "Party No",
+    "unknownTurret": "Unknown Turret"
+  }
+}

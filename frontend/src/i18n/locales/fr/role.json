@@ -1,0 +1,58 @@
+{
+  "entity": {
+    "singular": "Rôle",
+    "plural": "Rôles"
+  },
+  "fields": {
+    "id": "Identifiant",
+    "name": "Nom du Rôle",
+    "description": "Description",
+    "permissions": "Permissions",
+    "permissionCount": "{{count}} permission",
+    "permissionCount_plural": "{{count}} permissions",
+    "createdAt": "Créé le"
+  },
+  "actions": {
+    "create": "Ajouter un Rôle",
+    "edit": "Modifier le Rôle",
+    "delete": "Supprimer le Rôle",
+    "managePermissions": "Gérer les Permissions"
+  },
+  "messages": {
+    "createSuccess": "Rôle créé avec succès.",
+    "createError": "Échec de la création du rôle.",
+    "updateSuccess": "Rôle mis à jour avec succès.",
+    "updateError": "Échec de la mise à jour du rôle.",
+    "deleteSuccess": "Rôle supprimé avec succès.",
+    "deleteError": "Échec de la suppression du rôle.",
+    "permissionsUpdated": "Permissions mises à jour avec succès.",
+    "permissionsError": "Échec de la mise à jour des permissions."
+  },
+  "table": {
+    "noRoles": "Aucun rôle trouvé.",
+    "searchPlaceholder": "Rechercher un rôle...",
+    "columnName": "Nom",
+    "columnActions": "Actions"
+  },
+  "modals": {
+    "createTitle": "Créer un Nouveau Rôle",
+    "editTitle": "Modifier le Rôle",
+    "deleteTitle": "Supprimer le Rôle",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer le rôle \"{{roleName}}\" ? Les utilisateurs ayant ce rôle perdront ses permissions.",
+    "deleteConfirmGeneric": "Êtes-vous sûr de vouloir supprimer ce rôle ? Cette action est irréversible.",
+    "managePermissionsTitle": "Gérer les Permissions — {{roleName}}",
+    "roleNameLabel": "Nom du Rôle *",
+    "roleNamePlaceholder": "ex. : ADMIN, OBSERVATEUR, ÉDITEUR",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Décrire le but de ce rôle",
+    "selectAll": "Tout sélectionner",
+    "deselectAll": "Tout désélectionner",
+    "selectedCount": "{{selected}} / {{total}} sélectionné(s)",
+    "noPermissionsAvailable": "Aucune permission disponible. Créez d'abord des permissions de page.",
+    "savePermissions": "Enregistrer les Permissions",
+    "creating": "Création en cours...",
+    "createRole": "Créer le Rôle",
+    "saving": "Enregistrement...",
+    "saveChanges": "Enregistrer les modifications"
+  }
+}

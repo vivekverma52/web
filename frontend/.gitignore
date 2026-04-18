@@ -1,0 +1,46 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+public/tiles/*.pmtiles
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+assets/
+dist.zip
+
+# Environment variables
+.env
+.env.*
+
+# Tomcat / Server artifacts
+WEB-INF/
+public/WEB-INF/
+
+# PMTiles / map data
+public/tiles/
+
+# Media files
+*.mp3
+
+# Local configs
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

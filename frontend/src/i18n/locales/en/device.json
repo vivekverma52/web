@@ -1,0 +1,31 @@
+{
+  "entity": { "singular": "IP Phone", "plural": "IP Phones" },
+  "page": {
+    "title": "Device Management",
+    "addDevice": "Add Device",
+    "chartStatus": "Status",
+    "chartTypes": "Types"
+  },
+  "fields": {
+    "id": "ID", "name": "Device Name", "ipAddress": "IP Address",
+    "port": "Port", "macAddress": "MAC Address", "model": "Model",
+    "status": "Status", "location": "Location", "turretId": "Associated Turret"
+  },
+  "actions": {
+    "create": "Add IP Phone", "edit": "Edit IP Phone", "delete": "Delete IP Phone"
+  },
+  "messages": {
+    "createSuccess": "IP Phone created successfully.",
+    "createError": "Failed to create IP Phone.",
+    "updateSuccess": "IP Phone updated successfully.",
+    "updateError": "Failed to update IP Phone.",
+    "deleteSuccess": "IP Phone deleted successfully.",
+    "deleteError": "Failed to delete IP Phone."
+  },
+  "table": { "noDevices": "No IP phones found.", "searchPlaceholder": "Search IP phones..." },
+  "modals": {
+    "createTitle": "Add IP Phone", "editTitle": "Edit IP Phone",
+    "deleteTitle": "Delete IP Phone",
+    "deleteConfirm": "Are you sure you want to delete this IP phone? This action cannot be undone."
+  }
+}

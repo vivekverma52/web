@@ -1,0 +1,51 @@
+{
+  "filters": {
+    "title": "Filters", "startDate": "Start Date", "endDate": "End Date",
+    "turretName": "Turret Name", "lineName": "Line Name", "partyNumber": "Party Number",
+    "state": "State", "username": "Username", "applyFilters": "Apply Filters",
+    "clearFilters": "Clear Filters", "selectDate": "Select date",
+    "allTurrets": "All turrets", "allStates": "All states",
+    "deviceIdentifier": "Device ID", "callId": "Call ID",
+    "reason": "Reason", "lineNo": "Line No", "to": "To", "searchTurret": "Search turret..."
+  },
+  "columns": {
+    "dateTime": "Date & Time", "turretName": "Turret Name", "lineName": "Line Name",
+    "partyNumber": "Party Number", "duration": "Duration", "state": "State", "type": "Type",
+    "username": "Username", "loginTime": "Login Time", "logoutTime": "Logout Time",
+    "ipAddress": "IP Address", "disconnectTime": "Disconnect Time", "reconnectTime": "Reconnect Time",
+    "sessionDuration": "Session Duration", "deviceId": "Device ID", "callId": "Call ID",
+    "createdOn": "Created On", "reason": "Reason", "timestamp": "Timestamp", "lineNo": "Line No",
+    "loginState": "Login State", "logoutState": "Logout State", "status": "Status"
+  },
+  "charts": {
+    "states": "States",
+    "byHour": "By Hour",
+    "reasons": "Reasons",
+    "timeline": "Timeline",
+    "byTurret": "By Turret"
+  },
+  "pages": {
+    "callAudit": { "title": "Turret Call Audit", "description": "Detailed turret call history with advanced filters." },
+    "loginLogoutAudit": { "title": "Login/Logout Audit", "description": "Login and logout session log." },
+    "ipPhoneAudit": { "title": "IP Phone Audit", "description": "IP phone activity history." },
+    "ipPhoneDisconnect": { "title": "IP Phone Disconnects", "description": "IP phone disconnect event log." },
+    "turretDisconnect": { "title": "Turret Disconnects", "description": "Turret disconnect event log." }
+  },
+  "export": {
+    "button": "Export to Excel", "success": "Export successful.", "error": "Export failed.",
+    "filename": "report_{{date}}"
+  },
+  "callStates": {
+    "conv": "Conv", "conn": "Conn", "disc": "Disc", "idle": "Idle"
+  },
+  "recording": {
+    "title": "Recordings", "available": "Available", "notAvailable": "N/A"
+  },
+  "stats": {
+    "turrets": "Turrets", "lines": "Lines"
+  },
+  "noData": "No data available for the selected filters.",
+  "noSessionData": "No session data available",
+  "noMatchFilters": "No records match your filters",
+  "loading": "Loading report data..."
+}

@@ -1,0 +1,31 @@
+{
+  "accessDenied": {
+    "title": "Accès Refusé",
+    "description": "Vous n'avez pas la permission d'accéder à cette page. Contactez votre administrateur pour demander l'accès."
+  },
+  "notFound": {
+    "title": "Page Introuvable",
+    "description": "La page que vous recherchez n'existe pas ou a été déplacée.",
+    "backHome": "Retour à l'accueil"
+  },
+  "settingsComingSoon": {
+    "title": "Paramètres Bientôt Disponibles",
+    "description": "Cette fonctionnalité est en cours de développement."
+  },
+  "generic": {
+    "title": "Une erreur est survenue",
+    "description": "Quelque chose s'est mal passé. Veuillez réessayer.",
+    "retry": "Réessayer"
+  },
+  "network": {
+    "title": "Erreur Réseau",
+    "description": "Impossible de se connecter au serveur. Vérifiez votre connexion.",
+    "serverError": "Erreur serveur. Veuillez contacter l'administrateur.",
+    "timeout": "La requête a expiré. Veuillez réessayer."
+  },
+  "boundary": {
+    "title": "Erreur Inattendue",
+    "description": "Une erreur inattendue s'est produite dans cette section.",
+    "reload": "Recharger"
+  }
+}

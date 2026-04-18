@@ -1,0 +1,22 @@
+{
+  "required": "This field is required.",
+  "minLength": "This field must be at least {{count}} character.",
+  "minLength_plural": "This field must be at least {{count}} characters.",
+  "maxLength": "This field cannot exceed {{count}} character.",
+  "maxLength_plural": "This field cannot exceed {{count}} characters.",
+  "email": "Invalid email address.",
+  "invalidIp": "Invalid IP address (expected format: xxx.xxx.xxx.xxx).",
+  "invalidPort": "Invalid port. Must be between 1 and 65535.",
+  "positiveNumber": "Must be a positive number.",
+  "integer": "Must be a whole number.",
+  "passwordMin": "Password must be at least 8 characters.",
+  "passwordMatch": "Passwords do not match.",
+  "usernameMin": "Username must be at least 3 characters.",
+  "invalidFormat": "Invalid format.",
+  "unique": "This value is already in use.",
+  "selectOption": "Please select an option.",
+  "numberMin": "Minimum value is {{min}}.",
+  "numberMax": "Maximum value is {{max}}.",
+  "noSpecialChars": "Special characters are not allowed.",
+  "alphanumeric": "Only alphanumeric characters are allowed."
+}

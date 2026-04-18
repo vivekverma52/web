@@ -1,0 +1,98 @@
+{
+  "entity": {
+    "singular": "Utilisateur",
+    "plural": "Utilisateurs"
+  },
+  "fields": {
+    "id": "Identifiant",
+    "name": "Nom",
+    "fullName": "Nom complet",
+    "username": "Nom d'utilisateur",
+    "password": "Mot de passe",
+    "phoneNumber": "Numéro de téléphone",
+    "gender": "Genre",
+    "genderMale": "Homme",
+    "genderFemale": "Femme",
+    "genderOther": "Autre",
+    "locationId": "Identifiant de localisation",
+    "roles": "Rôles",
+    "assignRoles": "Assigner des Rôles",
+    "status": "Statut",
+    "createdAt": "Créé le",
+    "lastLogin": "Dernière connexion"
+  },
+  "actions": {
+    "create": "Ajouter un Utilisateur",
+    "edit": "Modifier l'Utilisateur",
+    "delete": "Supprimer l'Utilisateur",
+    "assignRoles": "Assigner des Rôles"
+  },
+  "messages": {
+    "createSuccess": "Utilisateur créé avec succès.",
+    "createError": "Échec de la création de l'utilisateur.",
+    "updateSuccess": "Utilisateur mis à jour avec succès.",
+    "updateError": "Échec de la mise à jour de l'utilisateur.",
+    "deleteSuccess": "Utilisateur supprimé avec succès.",
+    "deleteError": "Échec de la suppression de l'utilisateur."
+  },
+  "table": {
+    "noUsers": "Aucun utilisateur trouvé.",
+    "searchPlaceholder": "Rechercher un utilisateur..."
+  },
+  "tabs": {
+    "users": "Utilisateurs",
+    "roles": "Rôles",
+    "permissions": "Permissions"
+  },
+  "modals": {
+    "createTitle": "Créer un Nouvel Utilisateur",
+    "editTitle": "Modifier l'Utilisateur",
+    "editTitleWithName": "Modifier l'Utilisateur : {{username}}",
+    "deleteTitle": "Supprimer l'Utilisateur",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cet utilisateur ? Cette action est irréversible.",
+    "noRolesAvailable": "Aucun rôle disponible. Créez d'abord des rôles.",
+    "noUserSelected": "Erreur : Aucun utilisateur sélectionné pour la modification",
+    "fullNameLabel": "Nom complet *",
+    "fullNameOptionalLabel": "Nom complet",
+    "fullNamePlaceholder": "Entrez le nom complet",
+    "usernameLabelRequired": "Nom d'utilisateur *",
+    "usernamePlaceholder": "Entrez le nom d'utilisateur",
+    "passwordLabel": "Mot de passe *",
+    "passwordPlaceholder": "Entrez le mot de passe",
+    "phoneLabel": "Numéro de téléphone *",
+    "phoneOptionalLabel": "Numéro de téléphone",
+    "phonePlaceholder": "ex. 9876546210",
+    "genderLabel": "Genre *",
+    "genderOptionalLabel": "Genre",
+    "genderPlaceholder": "Sélectionnez le genre",
+    "locationIdLabel": "Identifiant de localisation *",
+    "locationIdOptionalLabel": "Identifiant de localisation",
+    "locationIdPlaceholder": "ex. 1",
+    "assignRolesLabel": "Assigner des Rôles *",
+    "assignRolesOptionalLabel": "Assigner des Rôles",
+    "creating": "Création en cours...",
+    "createUser": "Créer l'Utilisateur",
+    "saving": "Enregistrement...",
+    "saveChanges": "Enregistrer les modifications"
+  },
+  "profile": {
+    "personalInfo": "Informations Personnelles",
+    "personalInfoDesc": "Détails du compte et coordonnées",
+    "noRolesAssigned": "Aucun rôle attribué",
+    "noTurretAssigned": "Aucune tourelle attribuée",
+    "contactAdmin": "Contactez l'administrateur pour obtenir une tourelle.",
+    "memberSince": "Membre depuis",
+    "assignedTurret": "Tourelle Assignée",
+    "turretDetails": "Détails de la Tourelle",
+    "turretDetailsDesc": "Configuration matérielle et réseau",
+    "loadingTurret": "Chargement des informations de la tourelle...",
+    "turretUnavailable": "Détails de la tourelle indisponibles",
+    "failedToLoad": "Échec du chargement du profil.",
+    "notificationIp": "IP de notification",
+    "channels": "Canaux",
+    "coordinates": "Coordonnées",
+    "officeLocation": "Emplacement du bureau",
+    "turretId": "ID de tourelle",
+    "ipAddress": "Adresse IP"
+  }
+}

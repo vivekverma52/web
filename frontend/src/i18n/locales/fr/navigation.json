@@ -1,0 +1,17 @@
+{
+  "turretLocation": "Localisation Tourelle",
+  "dashboard": "Tableau de bord",
+  "turretManagement": "Gestion des Tourelles",
+  "devices": "Téléphones IP",
+  "loginLogoutAudit": "Audit Connexion/Déconnexion",
+  "turretCallAudit": "Audit Appels Tourelle",
+  "ipPhoneAudit": "Audit Téléphones IP",
+  "ipPhoneDisconnect": "Déconnexion Téléphones IP",
+  "turretDisconnect": "Déconnexion Tourelle",
+  "hostConfigDetails": "Configuration Hôte",
+  "userManagement": "Gestion Utilisateurs",
+  "dealDashboard": "Tableau CRM",
+  "profile": "Profil",
+  "settings": "Paramètres",
+  "reports": "Rapports"
+}

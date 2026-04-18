@@ -1,0 +1,52 @@
+{
+  "entity": {
+    "singular": "Permission",
+    "plural": "Permissions"
+  },
+  "fields": {
+    "id": "Identifiant",
+    "name": "Nom de la Permission",
+    "path": "Chemin d'accès",
+    "description": "Description",
+    "module": "Module"
+  },
+  "actions": {
+    "create": "Ajouter une Permission",
+    "createBulk": "Créer des Permissions en masse",
+    "edit": "Modifier la Permission",
+    "delete": "Supprimer la Permission",
+    "createAllPages": "Créer Toutes les Pages",
+    "creating": "Création en cours..."
+  },
+  "messages": {
+    "createSuccess": "Permission créée avec succès.",
+    "createError": "Échec de la création de la permission.",
+    "updateSuccess": "Permission mise à jour avec succès.",
+    "updateError": "Échec de la mise à jour de la permission.",
+    "deleteSuccess": "Permission supprimée avec succès.",
+    "deleteError": "Échec de la suppression de la permission.",
+    "bulkCreateSuccess": "Permissions créées en masse avec succès.",
+    "bulkCreateError": "Échec de la création en masse des permissions."
+  },
+  "table": {
+    "noPermissions": "Aucune permission trouvée.",
+    "searchPlaceholder": "Rechercher une permission...",
+    "columnName": "Nom de la Permission",
+    "columnDescription": "Description",
+    "columnActions": "Actions"
+  },
+  "modals": {
+    "createTitle": "Créer une Permission",
+    "editTitle": "Modifier la Permission",
+    "deleteTitle": "Supprimer la Permission",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer la permission \"{{name}}\" ? Les rôles ayant cette permission perdront l'accès.",
+    "deleteConfirmGeneric": "Êtes-vous sûr de vouloir supprimer cette permission ? Cette action est irréversible.",
+    "noPermissionsAvailable": "Aucune permission disponible. Créez d'abord des permissions de page.",
+    "permissionNameLabel": "Nom de la Permission *",
+    "permissionNamePlaceholder": "ex. : CRÉER_UTILISATEUR",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Décrire cette permission",
+    "saving": "Enregistrement...",
+    "saveChanges": "Enregistrer les modifications"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "turretLocation": "Turret Location",
+  "dashboard": "Dashboard",
+  "turretManagement": "Turret Management",
+  "devices": "IP Phones",
+  "loginLogoutAudit": "Login/Logout Audit",
+  "turretCallAudit": "Turret Call Audit",
+  "ipPhoneAudit": "IP Phone Audit",
+  "ipPhoneDisconnect": "IP Phone Disconnect",
+  "turretDisconnect": "Turret Disconnect",
+  "hostConfigDetails": "Host Config Details",
+  "userManagement": "User Management",
+  "dealDashboard": "Deal Dashboard",
+  "profile": "Profile",
+  "settings": "Settings",
+  "reports": "Reports"
+}

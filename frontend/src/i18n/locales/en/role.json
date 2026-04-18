@@ -1,0 +1,41 @@
+{
+  "entity": { "singular": "Role", "plural": "Roles" },
+  "fields": {
+    "id": "ID", "name": "Role Name", "description": "Description",
+    "permissions": "Permissions", "permissionCount": "{{count}} permission",
+    "permissionCount_plural": "{{count}} permissions", "createdAt": "Created At"
+  },
+  "actions": {
+    "create": "Add Role", "edit": "Edit Role",
+    "delete": "Delete Role", "managePermissions": "Manage Permissions"
+  },
+  "messages": {
+    "createSuccess": "Role created successfully.", "createError": "Failed to create role.",
+    "updateSuccess": "Role updated successfully.", "updateError": "Failed to update role.",
+    "deleteSuccess": "Role deleted successfully.", "deleteError": "Failed to delete role.",
+    "permissionsUpdated": "Permissions updated successfully.",
+    "permissionsError": "Failed to update permissions."
+  },
+  "table": { "noRoles": "No roles found.", "searchPlaceholder": "Search roles...", "columnName": "Name", "columnActions": "Actions" },
+  "modals": {
+    "createTitle": "Create New Role",
+    "editTitle": "Edit Role",
+    "deleteTitle": "Delete Role",
+    "deleteConfirm": "Are you sure you want to delete role \"{{roleName}}\"? Users with this role will lose its permissions.",
+    "deleteConfirmGeneric": "Are you sure you want to delete this role? This action cannot be undone.",
+    "managePermissionsTitle": "Manage Permissions — {{roleName}}",
+    "roleNameLabel": "Role Name *",
+    "roleNamePlaceholder": "e.g., ADMIN, VIEWER, EDITOR",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Describe this role's purpose",
+    "selectAll": "Select All",
+    "deselectAll": "Deselect All",
+    "selectedCount": "{{selected}} / {{total}} selected",
+    "noPermissionsAvailable": "No permissions available. Create page permissions first.",
+    "savePermissions": "Save Permissions",
+    "creating": "Creating...",
+    "createRole": "Create Role",
+    "saving": "Saving...",
+    "saveChanges": "Save Changes"
+  }
+}

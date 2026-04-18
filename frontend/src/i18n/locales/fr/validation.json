@@ -1,0 +1,22 @@
+{
+  "required": "Ce champ est obligatoire.",
+  "minLength": "Ce champ doit contenir au moins {{count}} caractère.",
+  "minLength_plural": "Ce champ doit contenir au moins {{count}} caractères.",
+  "maxLength": "Ce champ ne peut pas dépasser {{count}} caractère.",
+  "maxLength_plural": "Ce champ ne peut pas dépasser {{count}} caractères.",
+  "email": "Adresse e-mail invalide.",
+  "invalidIp": "Adresse IP invalide (format attendu : xxx.xxx.xxx.xxx).",
+  "invalidPort": "Port invalide. Doit être compris entre 1 et 65535.",
+  "positiveNumber": "Doit être un nombre positif.",
+  "integer": "Doit être un nombre entier.",
+  "passwordMin": "Le mot de passe doit contenir au moins 8 caractères.",
+  "passwordMatch": "Les mots de passe ne correspondent pas.",
+  "usernameMin": "Le nom d'utilisateur doit contenir au moins 3 caractères.",
+  "invalidFormat": "Format invalide.",
+  "unique": "Cette valeur est déjà utilisée.",
+  "selectOption": "Veuillez sélectionner une option.",
+  "numberMin": "La valeur minimale est {{min}}.",
+  "numberMax": "La valeur maximale est {{max}}.",
+  "noSpecialChars": "Les caractères spéciaux ne sont pas autorisés.",
+  "alphanumeric": "Seuls les caractères alphanumériques sont autorisés."
+}

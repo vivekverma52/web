@@ -1,0 +1,60 @@
+{
+  "entity": {
+    "singular": "Configuration Hôte",
+    "plural": "Configurations Hôte"
+  },
+  "page": {
+    "title": "Configuration IP Hôte",
+    "subtitle": "Gérer les noms d'hôtes et les mappages d'adresses IP",
+    "totalHosts": "Total des Hôtes",
+    "addHost": "Ajouter un Hôte"
+  },
+  "fields": {
+    "id": "Identifiant",
+    "name": "Nom de la Configuration",
+    "hostName": "Nom d'Hôte",
+    "ipAddress": "Adresse IP Hôte",
+    "port": "Port",
+    "protocol": "Protocole",
+    "description": "Description",
+    "status": "Statut",
+    "createdAt": "Créé le"
+  },
+  "placeholders": {
+    "hostName": "Entrez le nom d'hôte",
+    "ipAddress": "ex. 192.168.100.93"
+  },
+  "actions": {
+    "create": "Ajouter une Configuration",
+    "edit": "Modifier la Configuration",
+    "delete": "Supprimer la Configuration"
+  },
+  "messages": {
+    "createSuccess": "Configuration hôte créée avec succès.",
+    "createError": "Échec de la création de la configuration.",
+    "updateSuccess": "Configuration hôte mise à jour avec succès.",
+    "updateError": "Échec de la mise à jour de la configuration.",
+    "deleteSuccess": "Configuration hôte supprimée avec succès.",
+    "deleteError": "Échec de la suppression de la configuration.",
+    "hostFound": "Hôte trouvé",
+    "hostNotFound": "Introuvable",
+    "hostFoundDesc": "Hôte : {{name}} | IP : {{ip}}",
+    "hostNotFoundDesc": "Aucune configuration hôte trouvée pour l'IP : {{ip}}",
+    "deleteConfirmHost": "Êtes-vous sûr de vouloir supprimer l'hôte \"{{name}}\" ({{ip}}) ? Cette action est irréversible."
+  },
+  "table": {
+    "noConfigs": "Aucune configuration trouvée.",
+    "searchPlaceholder": "Rechercher une configuration...",
+    "noHostsFound": "Aucune configuration hôte trouvée. Créez-en une pour commencer.",
+    "searchByIp": "Rechercher par adresse IP...",
+    "loading": "Chargement des configurations hôte...",
+    "hostName": "Nom d'Hôte",
+    "ipAddress": "Adresse IP"
+  },
+  "modals": {
+    "createTitle": "Ajouter une Configuration Hôte",
+    "editTitle": "Modifier la Configuration Hôte",
+    "deleteTitle": "Supprimer la Configuration Hôte",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette configuration ? Cette action est irréversible."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "app": {
+    "name": "SYNC-CALL",
+    "poweredBy": "Propulsé par",
+    "brand": "exato.ai"
+  },
+  "actions": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "create": "Créer",
+    "update": "Mettre à jour",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "export": "Exporter",
+    "import": "Importer",
+    "confirm": "Confirmer",
+    "close": "Fermer",
+    "reset": "Réinitialiser",
+    "apply": "Appliquer",
+    "view": "Afficher",
+    "upload": "Téléverser",
+    "download": "Télécharger",
+    "refresh": "Actualiser",
+    "add": "Ajouter",
+    "remove": "Retirer"
+  },
+  "status": {
+    "active": "Actif",
+    "inactive": "Inactif",
+    "connected": "Connecté",
+    "disconnected": "Déconnecté",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "warning": "Avertissement",
+    "online": "En ligne",
+    "offline": "Hors ligne",
+    "pending": "En attente",
+    "idle": "Inactif",
+    "completed": "Terminé"
+  },
+  "labels": {
+    "total": "Total",
+    "status": "Statut",
+    "name": "Nom",
+    "actions": "Actions",
+    "yes": "Oui",
+    "no": "Non",
+    "all": "Tout",
+    "none": "Aucun",
+    "id": "Identifiant",
+    "type": "Type",
+    "date": "Date",
+    "time": "Heure",
+    "description": "Description",
+    "location": "Emplacement",
+    "details": "Détails",
+    "data": "Données",
+    "results": "Résultats",
+    "noData": "Aucune donnée disponible"
+  },
+  "pagination": {
+    "previous": "Précédent",
+    "next": "Suivant",
+    "page": "Page",
+    "of": "sur",
+    "rowsPerPage": "Lignes par page",
+    "showing": "Affichage de {{start}} à {{end}} sur {{total}} entrées",
+    "noResults": "Aucun résultat"
+  },
+  "confirmation": {
+    "deleteTitle": "Confirmer la suppression",
+    "deleteMessage": "Êtes-vous sûr de vouloir supprimer cet élément ? Cette action est irréversible.",
+    "areYouSure": "Êtes-vous sûr ?"
+  },
+  "charts": {
+    "barChart": "Graphique en barres",
+    "pieChart": "Graphique circulaire",
+    "lineChart": "Graphique linéaire",
+    "areaChart": "Graphique de zone",
+    "donutChart": "Graphique en anneau",
+    "radialChart": "Graphique radial",
+    "noData": "Données insuffisantes pour afficher le graphique."
+  },
+  "table": {
+    "searchPlaceholder": "Rechercher...",
+    "noResults": "Aucun résultat trouvé.",
+    "loading": "Chargement des données..."
+  }
+}

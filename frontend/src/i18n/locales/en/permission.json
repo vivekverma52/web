@@ -1,0 +1,36 @@
+{
+  "entity": { "singular": "Permission", "plural": "Permissions" },
+  "fields": {
+    "id": "ID", "name": "Permission Name", "path": "Path",
+    "description": "Description", "module": "Module"
+  },
+  "actions": {
+    "create": "Add Permission", "createBulk": "Bulk Create Permissions",
+    "edit": "Edit Permission", "delete": "Delete Permission",
+    "createAllPages": "Create All Pages", "creating": "Creating..."
+  },
+  "messages": {
+    "createSuccess": "Permission created successfully.", "createError": "Failed to create permission.",
+    "updateSuccess": "Permission updated successfully.", "updateError": "Failed to update permission.",
+    "deleteSuccess": "Permission deleted successfully.", "deleteError": "Failed to delete permission.",
+    "bulkCreateSuccess": "Permissions bulk created successfully.",
+    "bulkCreateError": "Failed to bulk create permissions."
+  },
+  "table": {
+    "noPermissions": "No permissions found.", "searchPlaceholder": "Search permissions...",
+    "columnName": "Permission Name", "columnDescription": "Description", "columnActions": "Actions"
+  },
+  "modals": {
+    "createTitle": "Create Permission", "editTitle": "Edit Permission",
+    "deleteTitle": "Delete Permission",
+    "deleteConfirm": "Are you sure you want to delete permission \"{{name}}\"? Roles with this permission will lose access.",
+    "deleteConfirmGeneric": "Are you sure you want to delete this permission? This action cannot be undone.",
+    "noPermissionsAvailable": "No permissions available. Create page permissions first.",
+    "permissionNameLabel": "Permission Name *",
+    "permissionNamePlaceholder": "e.g., CREATE_USER",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Describe this permission",
+    "saving": "Saving...",
+    "saveChanges": "Save Changes"
+  }
+}

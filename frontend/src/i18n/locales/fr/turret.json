@@ -1,0 +1,90 @@
+{
+  "entity": {
+    "singular": "Tourelle",
+    "plural": "Tourelles"
+  },
+  "page": {
+    "title": "Gestion des Tourelles",
+    "chartStatus": "Statut",
+    "chartChannels": "Canaux"
+  },
+  "fields": {
+    "id": "Identifiant Tourelle",
+    "name": "Nom de la Tourelle",
+    "ipAddress": "Adresse IP",
+    "port": "Port",
+    "notificationIp": "IP de Notification",
+    "subscribePort": "Port d'Abonnement",
+    "profileName": "Nom du Profil",
+    "officeLocation": "Emplacement Bureau",
+    "latitude": "Latitude",
+    "longitude": "Longitude",
+    "numberOfChannels": "Nombre de Canaux",
+    "channel": "Canal",
+    "channelPort": "Canal {{number}} - Port",
+    "channelNumber": "Canal #{{number}}",
+    "channelNumberLabel": "Numéro de Canal",
+    "channelConfiguration": "Configuration des Canaux",
+    "status": "Statut",
+    "state": "État",
+    "active": "Actif",
+    "inactive": "Inactif"
+  },
+  "placeholders": {
+    "turretId": "Entrez l'Identifiant Tourelle",
+    "profileName": "Entrez le Nom du Profil",
+    "turretName": "Entrez le Nom de la Tourelle",
+    "ipAddress": "Entrez l'Adresse IP",
+    "port": "Entrez le Port",
+    "notificationIp": "Entrez l'IP de Notification",
+    "subscribePort": "Entrez le Port d'Abonnement",
+    "officeLocation": "Entrez l'Emplacement Bureau",
+    "latitude": "ex. 18.9582° N",
+    "longitude": "ex. 72.8321° E",
+    "numberOfChannels": "Entrez le Nombre de Canaux",
+    "channelPort": "Entrez le Port",
+    "channelNumber": "Canal #"
+  },
+  "actions": {
+    "create": "Créer une Tourelle",
+    "edit": "Modifier la Tourelle",
+    "delete": "Supprimer la Tourelle",
+    "uploadCsv": "Téléverser un CSV",
+    "exportData": "Exporter les Données",
+    "viewChannels": "Voir les Canaux"
+  },
+  "messages": {
+    "createSuccess": "Tourelle créée avec succès.",
+    "createError": "Échec de la création de la tourelle.",
+    "updateSuccess": "Tourelle mise à jour avec succès.",
+    "updateError": "Échec de la mise à jour de la tourelle.",
+    "deleteSuccess": "Tourelle supprimée avec succès.",
+    "deleteError": "Échec de la suppression de la tourelle.",
+    "csvSuccess": "Fichier CSV téléversé avec succès.",
+    "csvError": "Échec du téléversement CSV.",
+    "invalidCsv": "Type de fichier invalide. Veuillez téléverser un fichier CSV.",
+    "hostFound": "Hôte trouvé",
+    "hostNotFound": "Hôte introuvable",
+    "pagesCreated": "Pages créées avec succès.",
+    "pagesError": "Échec de la création des pages."
+  },
+  "table": {
+    "noTurrets": "Aucune tourelle trouvée.",
+    "searchPlaceholder": "Rechercher une tourelle..."
+  },
+  "csv": {
+    "title": "Téléverser un CSV",
+    "titleFull": "Téléverser des Tourelles via CSV",
+    "description": "Importez plusieurs tourelles à la fois en téléversant un fichier CSV.",
+    "selectFile": "Sélectionner un fichier CSV",
+    "dragDrop": "Déposez votre fichier CSV ici",
+    "clickToBrowse": "ou cliquez pour parcourir",
+    "uploading": "Téléversement en cours..."
+  },
+  "modals": {
+    "createTitle": "Créer une Tourelle",
+    "editTitle": "Modifier la Tourelle",
+    "deleteTitle": "Supprimer la Tourelle",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette tourelle ? Cette action est irréversible."
+  }
+}
